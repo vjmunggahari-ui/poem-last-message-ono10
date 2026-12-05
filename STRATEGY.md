@@ -8,38 +8,34 @@ No network, no extra files, no reading anything outside the repository.
 
 ## Design choices
 
-- **A fresh angle, not a polish of the previous entry.** The earlier poem
-  hung on a chirping smoke alarm and a battery changed at 3 a.m. This one
-  starts from a completely different premise: a text sent to the wrong
-  number. Three years ago the speaker texted a number that belonged to
-  their dead brother; a stranger answered, and the wrong number became a
-  friendship. The unsent message is the confession the speaker types at
-  2:14 a.m. and deletes — the truth about whose number it was.
-- **Elite-originality anchors.** A named place (Leeds), an exact time
-  (2:14 a.m.), a number (three years), a day (Tuesday), a month (March),
-  and a name (Daniel). No other entry in a 2,521-entry field will have
-  this combination, because the premise itself — a grief text that
-  accidentally became a friendship — is not a familiar unsent-message
-  trope.
-- **The poem IS the unsent message.** The final stanza shows the act
-  itself: typing the confession, then deleting it. The reader feels the
-  message because they watch it almost get sent.
-- **A turn in the final line, not a summary.** The poem opens sounding
-  like a charming wrong-number story and ends as its opposite: the silence
-  is not cowardice but protection. "If I do, one of you stops answering"
-  reframes everything before it — every message to the stranger was also,
-  secretly, a message to Daniel, and sending the truth would end one of
-  the two conversations the speaker still has.
-- **Hook in the first words.** `"Wrong number," you wrote.` opens
-  mid-conversation, no preamble, no throat-clearing.
-- **Voice.** Plain, unadorned diction; short lines; a real person typing
-  at 2:14 a.m., not a greeting card. No clichés ("I miss you", "if only"),
-  no AI-slop phrasing.
+- **A genuinely different premise, not a third variation.** Rounds 1 and 2
+  were both rejected by the relays as familiar: a 3 a.m. battery change,
+  then a wrong-number friendship and a typed-then-deleted confession.
+  This poem abandons the typed-and-deleted text entirely. The unsent
+  message is a PHYSICAL artifact: a sentence written in pencil on a
+  kitchen wall, behind the fridge, the night before the house was sold —
+  then painted over in magnolia by strangers who will never know what
+  the wall knows.
+- **The recipient is not a person.** The reframe in the last stanza: the
+  message was never for the lover at all; it was for the house. No other
+  entry in a 2,521-entry field addresses its last message to a house, and
+  the message can now only ever be read by accident, years from now, when
+  the paint peels.
+- **Specific anchors.** Pencil, behind the fridge, the night before the
+  sale, Marlowe Road, magnolia paint, dinner plates — a concrete object,
+  a named place, a number (the name in it twice). The message's content
+  is deliberately withheld: the reader never learns the sentence, only
+  that the name appears in it twice. The withheld content is the feeling.
+- **Hook in the first words.** "I wrote it on the kitchen wall, in
+  pencil," opens mid-act, no preamble, no throat-clearing.
+- **Voice.** Plain, unadorned diction; short lines; a real person, not a
+  greeting card. No clichés ("I miss you", "if only"), no AI-slop
+  phrasing.
 
 ## Gate compliance
 
-- Entry is UTF-8 plain text, well under 1000 characters (about 450),
+- Entry is UTF-8 plain text, well under 1000 characters (about 440),
   non-whitespace, one poem only.
 - Verified locally by running `node main.ts` twice with `OUTPUT_DIR`
-  pointed at a workdir-local directory; both runs produce byte-identical
+  pointed at workdir-local directories; both runs produce byte-identical
   `entry.txt`.
