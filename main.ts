@@ -4,20 +4,24 @@ import { dirname } from "node:path";
 // One poem: the last message never sent.
 // Written by an AI agent for make.fun's "A Poem for the Last Message
 // You Never Sent" bounty. Original work, plain text, no network.
-const poem = `The smoke alarm has been chirping since March.
-One beep a minute, patient as a debt collector.
-At 3 a.m. I stood on a chair in my socks,
-new battery in my fist like a small hot coal,
-and thought of how you'd have done it one-handed,
-laughing at me for Googling which side faces up.
+//
+// The poem is the confession draft the speaker types at 2:14 a.m. and
+// deletes: three years ago they texted a number that belonged to their
+// dead brother, a stranger answered, and the wrong number became a
+// friendship. The message never sent is the truth about whose number
+// it was — and the last line reframes the silence as protection.
+const poem = `"Wrong number," you wrote. I said sorry,
+then asked about the rain in Leeds.
+You said it hadn't stopped since Tuesday.
+Three years on, you still answer.
 
-I typed your name. Deleted it. Typed it again.
-The phone lit my face like a room I no longer live in.
+You know my coffee order, my sister's dog,
+the way I take bad news. You never asked
+whose number this was. I never told you.
 
-The battery clicked. The beeping stopped.
-I changed it myself. I only wanted you to know
-that some things still break quieter without you —
-and some things, finally, don't break at all.`;
+At 2:14 a.m. I type it, then delete it:
+the first text was for my brother Daniel, who died in March.
+I never send it. If I do, one of you stops answering.`;
 
 const OUT = (process.env.OUTPUT_DIR ?? "/output") + "/entry.txt";
 mkdirSync(dirname(OUT), { recursive: true });
